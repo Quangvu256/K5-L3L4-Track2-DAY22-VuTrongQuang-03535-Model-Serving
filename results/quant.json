@@ -1,0 +1,576 @@
+{
+ "created": "2026-12-08T16:21:40+0700",
+ "engine": "LM Studio (llama.cpp-win-x86_64-vulkan-avx2 2.14.0)",
+ "machine": {
+  "os": "Windows 11",
+  "arch": "AMD64",
+  "python": "3.14.7",
+  "chip": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD"
+ },
+ "gate_thresholds": {
+  "max_mean_kld": 0.05,
+  "min_same_top_pct": 90,
+  "max_vi_drop_pts": 5,
+  "why": "Giu phan phoi token gan ban goc (KLD <= 0.05, trung top-1 >= 90%) va khong giam qua 5 diem % (~1-2/30 cau) tren tac vu van hanh tieng Viet LogiX.",
+  "file_edited": "2026-12-08T16:04:51"
+ },
+ "kld_base": null,
+ "rows": [
+  {
+   "model": "gemma-4-E2B-it-Q4_K_M.gguf",
+   "model_key": "google/gemma-4-e2b",
+   "size_gib": 3.1924557983875275,
+   "pp512_tok_s": 179.65351289051813,
+   "pp512_std": 20.686899280985635,
+   "tg128_tok_s": 29.312109999405017,
+   "tg128_std": 1.570035542160658,
+   "tg128_samples": [
+    29.12,
+    31.03,
+    26.79,
+    29.86,
+    29.76
+   ],
+   "repeats": 5,
+   "kld": {
+    "mean_kld": null,
+    "same_top_pct": null,
+    "note": "Không đo được qua LM Studio API (thiếu llama-perplexity và base logits 16-bit cho Gemma 4)."
+   },
+   "vi": {
+    "n": 30,
+    "correct": 20,
+    "score_pct": 66.66666666666667,
+    "items": [
+     {
+      "id": "vi00",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "910",
+      "output": "910",
+      "error": ""
+     },
+     {
+      "id": "vi01",
+      "kind": "plate",
+      "ok": false,
+      "answer": "51C-205.66",
+      "output": "",
+      "error": "empty stream (no tokens received)"
+     },
+     {
+      "id": "vi02",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Cần Thơ",
+      "output": "Cần Thơ",
+      "error": ""
+     },
+     {
+      "id": "vi03",
+      "kind": "cod_rule",
+      "ok": false,
+      "answer": "không",
+      "output": "Có",
+      "error": ""
+     },
+     {
+      "id": "vi04",
+      "kind": "status",
+      "ok": true,
+      "answer": "chờ lấy hàng",
+      "output": "chờ lấy hàng",
+      "error": ""
+     },
+     {
+      "id": "vi05",
+      "kind": "overload",
+      "ok": false,
+      "answer": "có",
+      "output": "Không",
+      "error": ""
+     },
+     {
+      "id": "vi06",
+      "kind": "count",
+      "ok": true,
+      "answer": "6",
+      "output": "6",
+      "error": ""
+     },
+     {
+      "id": "vi07",
+      "kind": "phone3",
+      "ok": false,
+      "answer": "969",
+      "output": "7969",
+      "error": ""
+     },
+     {
+      "id": "vi08",
+      "kind": "time_add",
+      "ok": true,
+      "answer": "16:45",
+      "output": "16:45",
+      "error": ""
+     },
+     {
+      "id": "vi09",
+      "kind": "medical",
+      "ok": true,
+      "answer": "có",
+      "output": "Có",
+      "error": ""
+     },
+     {
+      "id": "vi10",
+      "kind": "weight_sum",
+      "ok": false,
+      "answer": "1846",
+      "output": "2146",
+      "error": ""
+     },
+     {
+      "id": "vi11",
+      "kind": "plate",
+      "ok": false,
+      "answer": "36K-226.84",
+      "output": "",
+      "error": "empty stream (no tokens received)"
+     },
+     {
+      "id": "vi12",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Hà Nội",
+      "output": "Hà Nội",
+      "error": ""
+     },
+     {
+      "id": "vi13",
+      "kind": "cod_rule",
+      "ok": true,
+      "answer": "không",
+      "output": "Không",
+      "error": ""
+     },
+     {
+      "id": "vi14",
+      "kind": "status",
+      "ok": true,
+      "answer": "đã giao",
+      "output": "đã giao",
+      "error": ""
+     },
+     {
+      "id": "vi15",
+      "kind": "overload",
+      "ok": true,
+      "answer": "không",
+      "output": "Không",
+      "error": ""
+     },
+     {
+      "id": "vi16",
+      "kind": "count",
+      "ok": true,
+      "answer": "5",
+      "output": "5",
+      "error": ""
+     },
+     {
+      "id": "vi17",
+      "kind": "phone3",
+      "ok": true,
+      "answer": "083",
+      "output": "083",
+      "error": ""
+     },
+     {
+      "id": "vi18",
+      "kind": "time_add",
+      "ok": true,
+      "answer": "14:45",
+      "output": "14:45",
+      "error": ""
+     },
+     {
+      "id": "vi19",
+      "kind": "medical",
+      "ok": false,
+      "answer": "không",
+      "output": "Có",
+      "error": ""
+     },
+     {
+      "id": "vi20",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "1674",
+      "output": "1674",
+      "error": ""
+     },
+     {
+      "id": "vi21",
+      "kind": "plate",
+      "ok": true,
+      "answer": "43H-423.61",
+      "output": "43H-423.61",
+      "error": ""
+     },
+     {
+      "id": "vi22",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Đà Nẵng",
+      "output": "Đà Nẵng",
+      "error": ""
+     },
+     {
+      "id": "vi23",
+      "kind": "cod_rule",
+      "ok": false,
+      "answer": "không",
+      "output": "Có",
+      "error": ""
+     },
+     {
+      "id": "vi24",
+      "kind": "status",
+      "ok": true,
+      "answer": "giao thất bại",
+      "output": "giao thất bại",
+      "error": ""
+     },
+     {
+      "id": "vi25",
+      "kind": "overload",
+      "ok": false,
+      "answer": "có",
+      "output": "Không",
+      "error": ""
+     },
+     {
+      "id": "vi26",
+      "kind": "count",
+      "ok": true,
+      "answer": "4",
+      "output": "4",
+      "error": ""
+     },
+     {
+      "id": "vi27",
+      "kind": "phone3",
+      "ok": true,
+      "answer": "716",
+      "output": "716",
+      "error": ""
+     },
+     {
+      "id": "vi28",
+      "kind": "time_add",
+      "ok": true,
+      "answer": "11:30",
+      "output": "11:30",
+      "error": ""
+     },
+     {
+      "id": "vi29",
+      "kind": "medical",
+      "ok": false,
+      "answer": "không",
+      "output": "Có",
+      "error": ""
+     }
+    ]
+   },
+   "gate": {
+    "vi_drop_pts_vs_ref": 20.0,
+    "reference": "gemma-4-E4B-it-UD-Q4_K_XL.gguf",
+    "door1_kld": null,
+    "door2_long_context": null,
+    "door3_vi_tasks": false,
+    "pass": false,
+    "note": "TRƯỢT cửa 3 (tụt 20.0 điểm % > ngưỡng 5), thiếu cửa 1 (KLD)."
+   }
+  },
+  {
+   "model": "gemma-4-E4B-it-UD-Q4_K_XL.gguf",
+   "model_key": "gemma-4-e4b-it",
+   "size_gib": 4.751341223716736,
+   "pp512_tok_s": 94.25907946916013,
+   "pp512_std": 7.273098983330907,
+   "tg128_tok_s": 14.94945791015438,
+   "tg128_std": 0.34567851451580894,
+   "tg128_samples": [
+    14.9,
+    15.42,
+    14.54,
+    15.16,
+    14.74
+   ],
+   "repeats": 5,
+   "kld": {
+    "mean_kld": null,
+    "same_top_pct": null,
+    "note": "Không đo được qua LM Studio API (thiếu llama-perplexity và base logits 16-bit cho Gemma 4)."
+   },
+   "vi": {
+    "n": 30,
+    "correct": 26,
+    "score_pct": 86.66666666666667,
+    "items": [
+     {
+      "id": "vi00",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "910",
+      "output": "910",
+      "error": ""
+     },
+     {
+      "id": "vi01",
+      "kind": "plate",
+      "ok": true,
+      "answer": "51C-205.66",
+      "output": "51C-205.66",
+      "error": ""
+     },
+     {
+      "id": "vi02",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Cần Thơ",
+      "output": "Cần Thơ",
+      "error": ""
+     },
+     {
+      "id": "vi03",
+      "kind": "cod_rule",
+      "ok": true,
+      "answer": "không",
+      "output": "Không",
+      "error": ""
+     },
+     {
+      "id": "vi04",
+      "kind": "status",
+      "ok": true,
+      "answer": "chờ lấy hàng",
+      "output": "chờ lấy hàng",
+      "error": ""
+     },
+     {
+      "id": "vi05",
+      "kind": "overload",
+      "ok": false,
+      "answer": "có",
+      "output": "Không",
+      "error": ""
+     },
+     {
+      "id": "vi06",
+      "kind": "count",
+      "ok": true,
+      "answer": "6",
+      "output": "6",
+      "error": ""
+     },
+     {
+      "id": "vi07",
+      "kind": "phone3",
+      "ok": true,
+      "answer": "969",
+      "output": "969",
+      "error": ""
+     },
+     {
+      "id": "vi08",
+      "kind": "time_add",
+      "ok": true,
+      "answer": "16:45",
+      "output": "16:45",
+      "error": ""
+     },
+     {
+      "id": "vi09",
+      "kind": "medical",
+      "ok": true,
+      "answer": "có",
+      "output": "Có",
+      "error": ""
+     },
+     {
+      "id": "vi10",
+      "kind": "weight_sum",
+      "ok": false,
+      "answer": "1846",
+      "output": "1146",
+      "error": ""
+     },
+     {
+      "id": "vi11",
+      "kind": "plate",
+      "ok": true,
+      "answer": "36K-226.84",
+      "output": "36K-226.84",
+      "error": ""
+     },
+     {
+      "id": "vi12",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Hà Nội",
+      "output": "Hà Nội",
+      "error": ""
+     },
+     {
+      "id": "vi13",
+      "kind": "cod_rule",
+      "ok": true,
+      "answer": "không",
+      "output": "Không",
+      "error": ""
+     },
+     {
+      "id": "vi14",
+      "kind": "status",
+      "ok": true,
+      "answer": "đã giao",
+      "output": "đã giao",
+      "error": ""
+     },
+     {
+      "id": "vi15",
+      "kind": "overload",
+      "ok": true,
+      "answer": "không",
+      "output": "Không",
+      "error": ""
+     },
+     {
+      "id": "vi16",
+      "kind": "count",
+      "ok": true,
+      "answer": "5",
+      "output": "5",
+      "error": ""
+     },
+     {
+      "id": "vi17",
+      "kind": "phone3",
+      "ok": true,
+      "answer": "083",
+      "output": "083",
+      "error": ""
+     },
+     {
+      "id": "vi18",
+      "kind": "time_add",
+      "ok": true,
+      "answer": "14:45",
+      "output": "14:45",
+      "error": ""
+     },
+     {
+      "id": "vi19",
+      "kind": "medical",
+      "ok": true,
+      "answer": "không",
+      "output": "Không",
+      "error": ""
+     },
+     {
+      "id": "vi20",
+      "kind": "weight_sum",
+      "ok": false,
+      "answer": "1674",
+      "output": "",
+      "error": "empty stream (no tokens received)"
+     },
+     {
+      "id": "vi21",
+      "kind": "plate",
+      "ok": true,
+      "answer": "43H-423.61",
+      "output": "43H-423.61",
+      "error": ""
+     },
+     {
+      "id": "vi22",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Đà Nẵng",
+      "output": "Đà Nẵng",
+      "error": ""
+     },
+     {
+      "id": "vi23",
+      "kind": "cod_rule",
+      "ok": true,
+      "answer": "không",
+      "output": "Không",
+      "error": ""
+     },
+     {
+      "id": "vi24",
+      "kind": "status",
+      "ok": true,
+      "answer": "giao thất bại",
+      "output": "giao thất bại",
+      "error": ""
+     },
+     {
+      "id": "vi25",
+      "kind": "overload",
+      "ok": true,
+      "answer": "có",
+      "output": "Có",
+      "error": ""
+     },
+     {
+      "id": "vi26",
+      "kind": "count",
+      "ok": true,
+      "answer": "4",
+      "output": "4",
+      "error": ""
+     },
+     {
+      "id": "vi27",
+      "kind": "phone3",
+      "ok": true,
+      "answer": "716",
+      "output": "716",
+      "error": ""
+     },
+     {
+      "id": "vi28",
+      "kind": "time_add",
+      "ok": true,
+      "answer": "11:30",
+      "output": "11:30",
+      "error": ""
+     },
+     {
+      "id": "vi29",
+      "kind": "medical",
+      "ok": false,
+      "answer": "không",
+      "output": "Có",
+      "error": ""
+     }
+    ]
+   },
+   "gate": {
+    "vi_drop_pts_vs_ref": 0.0,
+    "reference": "gemma-4-E4B-it-UD-Q4_K_XL.gguf",
+    "door1_kld": null,
+    "door2_long_context": null,
+    "door3_vi_tasks": true,
+    "pass": false,
+    "note": "Qua cửa 3 (tiếng Việt), chưa đủ điều kiện kết luận qua toàn bộ gate vì thiếu cửa 1 (KLD)."
+   }
+  }
+ ]
+}

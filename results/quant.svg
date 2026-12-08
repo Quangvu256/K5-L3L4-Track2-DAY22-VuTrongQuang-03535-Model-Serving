@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 360' width='760' height='360' font-family='ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='13'>
+<rect width='760' height='360' rx='12' fill='#ffffff' stroke='#d8dee4'/>
+<text x='70' y='28' font-size='15' font-weight='700' fill='#1f2328'>So sánh model/quant trên LM Studio: tốc độ decode &amp; điểm tiếng Việt</text>
+<line x1='70' x2='590' y1='314.0' y2='314.0' stroke='#d8dee4'/><text x='62' y='318.0' text-anchor='end' fill='#57606a'>0</text>
+<line x1='70' x2='590' y1='258.8' y2='258.8' stroke='#d8dee4'/><text x='62' y='262.8' text-anchor='end' fill='#57606a'>20.0</text>
+<line x1='70' x2='590' y1='203.6' y2='203.6' stroke='#d8dee4'/><text x='62' y='207.6' text-anchor='end' fill='#57606a'>40.0</text>
+<line x1='70' x2='590' y1='148.3' y2='148.3' stroke='#d8dee4'/><text x='62' y='152.3' text-anchor='end' fill='#57606a'>60.0</text>
+<line x1='70' x2='590' y1='93.1' y2='93.1' stroke='#d8dee4'/><text x='62' y='97.1' text-anchor='end' fill='#57606a'>80.0</text>
+<text transform='translate(18 180.0) rotate(-90)' text-anchor='middle' fill='#57606a'></text>
+<text x='200.0' y='334' text-anchor='middle' fill='#1f2328'>gemma-4-E2B-it-Q4_K_M</text>
+<rect x='106.4' y='233.1' width='90.6' height='80.9' rx='3' fill='#2563eb'/><text x='151.7' y='228.1' text-anchor='middle' fill='#1f2328' font-size='12'>29.3</text>
+<rect x='200.0' y='129.9' width='90.6' height='184.1' rx='3' fill='#d97706'/><text x='245.3' y='124.9' text-anchor='middle' fill='#1f2328' font-size='12'>66.7</text>
+<text x='460.0' y='334' text-anchor='middle' fill='#1f2328'>gemma-4-E4B-it-UD-Q4_K_XL</text>
+<rect x='366.4' y='272.7' width='90.6' height='41.3' rx='3' fill='#2563eb'/><text x='411.7' y='267.7' text-anchor='middle' fill='#1f2328' font-size='12'>14.9</text>
+<rect x='460.0' y='74.7' width='90.6' height='239.3' rx='3' fill='#d97706'/><text x='505.3' y='69.7' text-anchor='middle' fill='#1f2328' font-size='12'>86.7</text>
+<rect x='606' y='49' width='14' height='14' rx='3' fill='#2563eb'/><text x='628' y='60' fill='#1f2328'>tg128 t/s</text>
+<rect x='606' y='71' width='14' height='14' rx='3' fill='#d97706'/><text x='628' y='82' fill='#1f2328'>điểm VN %</text>
+</svg>

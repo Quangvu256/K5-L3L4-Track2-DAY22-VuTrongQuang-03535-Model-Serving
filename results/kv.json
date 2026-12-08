@@ -1,0 +1,125 @@
+{
+ "created": "2026-12-08T16:07:08+0700",
+ "engine": "LM Studio (llama.cpp-win-x86_64-vulkan-avx2 2.14.0)",
+ "machine": {
+  "os": "Windows 11",
+  "arch": "AMD64",
+  "python": "3.14.7",
+  "chip": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD"
+ },
+ "ctx": 4096,
+ "calc": [
+  {
+   "config": "Qwen3-0.6B.json",
+   "layers": 28,
+   "heads": 16,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "bytes_per_token_f16": 114688.0,
+   "kib_per_token_f16": 112.0,
+   "mib_at_4096_f16": 448.0,
+   "mib_at_32768_f16": 3584.0
+  },
+  {
+   "config": "Qwen3-1.7B.json",
+   "layers": 28,
+   "heads": 16,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "bytes_per_token_f16": 114688.0,
+   "kib_per_token_f16": 112.0,
+   "mib_at_4096_f16": 448.0,
+   "mib_at_32768_f16": 3584.0
+  },
+  {
+   "config": "Qwen3-14B.json",
+   "layers": 40,
+   "heads": 40,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "bytes_per_token_f16": 163840.0,
+   "kib_per_token_f16": 160.0,
+   "mib_at_4096_f16": 640.0,
+   "mib_at_32768_f16": 5120.0
+  },
+  {
+   "config": "Qwen3-4B.json",
+   "layers": 36,
+   "heads": 32,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "bytes_per_token_f16": 147456.0,
+   "kib_per_token_f16": 144.0,
+   "mib_at_4096_f16": 576.0,
+   "mib_at_32768_f16": 4608.0
+  },
+  {
+   "config": "Qwen3-8B.json",
+   "layers": 36,
+   "heads": 32,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "bytes_per_token_f16": 147456.0,
+   "kib_per_token_f16": 144.0,
+   "mib_at_4096_f16": 576.0,
+   "mib_at_32768_f16": 4608.0
+  },
+  {
+   "config": "gemma-4-E2B (hybrid ISWA + shared KV)",
+   "layers_total": 35,
+   "shared_kv_layers": 20,
+   "kv_layers_full": 3,
+   "kv_layers_swa": 12,
+   "kv_heads": 1,
+   "head_dim_full": 512,
+   "head_dim_swa": 256,
+   "skipped": "hybrid ISWA (3 full + 12 SWA + 20 shared KV layers): cannot use uniform 2*L*H_kv*D formula; computed per-buffer"
+  }
+ ],
+ "server_checks": [
+  {
+   "model": "gemma-4-E2B-it-Q4_K_M.gguf",
+   "config": "gemma-4-E2B (ISWA)",
+   "cache_type": "q4_0/q4_0",
+   "ctx": 8192,
+   "parallel": 1,
+   "full_attn": {
+    "layers": 3,
+    "cells": 8192,
+    "calc_mib": 13.5,
+    "server_mib": 13.5
+   },
+   "swa_attn": {
+    "layers": 12,
+    "cells": 1024,
+    "calc_mib": 3.38,
+    "server_mib": 3.38
+   },
+   "calc_mib": 16.88,
+   "server_mib": 16.88,
+   "diff_pct": 0.03
+  },
+  {
+   "model": "gemma-4-E2B-it-Q4_K_M.gguf",
+   "config": "gemma-4-E2B (ISWA)",
+   "cache_type": "q4_0/q4_0",
+   "ctx": 131072,
+   "parallel": 4,
+   "full_attn": {
+    "layers": 3,
+    "cells": 131072,
+    "calc_mib": 216.0,
+    "server_mib": 216.0
+   },
+   "swa_attn": {
+    "layers": 12,
+    "cells": 2560,
+    "calc_mib": 8.44,
+    "server_mib": 8.44
+   },
+   "calc_mib": 224.44,
+   "server_mib": 224.44,
+   "diff_pct": 0.0
+  }
+ ]
+}
